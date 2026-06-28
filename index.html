@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+
+<h2>Login Form</h2>
+
+<form onsubmit="return loginUser()">
+    <label>Username:</label><br>
+    <input type="text" id="username" placeholder="Enter username"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="password" placeholder="Enter password"><br><br>
+
+    <button type="submit">Login</button>
+</form>
+
+<script>
+function loginUser() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    // demo password check
+    if(user == "admin" && pass == "1234") {
+        window.location.href = "welcome.html";
+        return false;
+    } else {
+        alert("Wrong username or password!");
+        return false;
+    }
+}
+</script>
+
+</body>
+</html>
